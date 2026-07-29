@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: whatsapp-sales-agent
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn demo_app:app --host 0.0.0.0 --port $PORT
